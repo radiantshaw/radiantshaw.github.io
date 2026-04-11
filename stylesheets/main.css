@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root {
+  --primary-dark: #1B211A;
+  --primary-light: #E0D9D9;
+
+  font-size: 16px;
+}
+
+body {
+  color: var(--primary-light);
+  background-color: var(--primary-dark);
+  font-family: "Share Tech Mono", monospace;
+  font-size: 1.3em;
+}
+
+.main-window {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+}
+
+.interaction {
+  color: #901E3E;
+}
+
+.prompt {
+  color: #628141;
+}
